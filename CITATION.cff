@@ -14,7 +14,7 @@ authors:
 license: MIT
 preferred-citation:
   type: article
-  title: "Predictor construction and station homogeneity matter more than model architecture in reanalysis-to-station wind speed downscaling: a probabilistic case study for wind energy at Jaipur, India"
+  title: "Predictor construction and station homogeneity matter more than model architecture in reanalysis-to-station wind speed downscaling: a probabilistic case study for wind energy at Jaipur, semi-arid India"
   authors:
     - family-names: Nagdeve
       given-names: Pratik
